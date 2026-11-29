@@ -7,9 +7,10 @@ yours on their machine, and never type their passwords for them.
 1. Install **VS Code** (code.visualstudio.com) and **Git** (git-scm.com, default options).
 2. In VS Code: Extensions → search "Claude Code" → Install. Click the Claude icon and
    sign in with their Claude account (Pro or higher).
-3. In the Claude panel, type:
+3. In the Claude panel, type (one line at a time):
    ```
    /plugin install aotearoa-starter --marketplace Aotearoa-SGKH/claude-kit
+   /plugin install habit-nudge --marketplace Aotearoa-SGKH/claude-kit
    ```
    (The repo is private: during the private stage, their GitHub account needs read access,
    or make the repo public once you're happy with it. It holds no client data.)

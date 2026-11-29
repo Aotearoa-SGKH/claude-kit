@@ -11,6 +11,12 @@
       "description": "Sets Claude up for a new person (interview → their own CLAUDE.md), builds and fixes skills with a done-checklist, and writes in plain NZ English.",
       "source": "./plugins/aotearoa-starter",
       "category": "productivity"
+    },
+    {
+      "name": "habit-nudge",
+      "description": "Nudges you to start a new session when one gets long, and reminds you to fix the skill, not the chat.",
+      "source": "./plugins/habit-nudge",
+      "category": "productivity"
     }
   ]
 }

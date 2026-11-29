@@ -1,0 +1,10 @@
+{
+  "name": "habit-nudge",
+  "version": "0.1.0",
+  "description": "Nudges you to start a new session when one gets long, and reminds you to fix the skill, not the chat.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Market Aotearoa"
+  },
+  "homepage": "https://marketaotearoa.org.nz"
+}
