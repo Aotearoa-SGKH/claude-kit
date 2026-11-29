@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "market-aotearoa",
+  "description": "Market Aotearoa's starter kit for setting Claude up for a person or small business.",
+  "owner": {
+    "name": "Market Aotearoa"
+  },
+  "plugins": [
+    {
+      "name": "aotearoa-starter",
+      "description": "Sets Claude up for a new person (interview → their own CLAUDE.md), builds and fixes skills with a done-checklist, and writes in plain NZ English.",
+      "source": "./plugins/aotearoa-starter",
+      "category": "productivity"
+    }
+  ]
+}

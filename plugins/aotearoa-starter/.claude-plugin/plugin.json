@@ -1,0 +1,10 @@
+{
+  "name": "aotearoa-starter",
+  "version": "0.1.0",
+  "description": "Sets Claude up for a new person (interview → their own CLAUDE.md), builds and fixes skills with a done-checklist, and writes in plain NZ English.",
+  "author": {
+    "name": "Market Aotearoa"
+  },
+  "homepage": "https://marketaotearoa.org.nz",
+  "keywords": ["onboarding", "skills", "writing", "small-business"]
+}
