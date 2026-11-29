@@ -12,8 +12,7 @@ yours on their machine, and never type their passwords for them.
    /plugin install aotearoa-starter --marketplace Aotearoa-SGKH/claude-kit
    /plugin install habit-nudge --marketplace Aotearoa-SGKH/claude-kit
    ```
-   (The repo is private: during the private stage, their GitHub account needs read access,
-   or make the repo public once you're happy with it. It holds no client data.)
+   (The repo is public and holds no client data, so no GitHub account is needed.)
 4. Restart the Claude panel, then type: **"set me up"**. The `client-setup` skill
    interviews them and writes their own CLAUDE.md.
 5. Build their first skill together: **"make a skill for <their most repeated job>"**.
