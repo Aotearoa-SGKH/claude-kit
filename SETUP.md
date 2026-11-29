@@ -7,7 +7,7 @@ yours on their machine, and never type their passwords for them.
 1. Install **VS Code** (code.visualstudio.com) and **Git** (git-scm.com, default options).
 2. In VS Code: Extensions → search "Claude Code" → Install. Click the Claude icon and
    sign in with their Claude account (Pro or higher).
-3. In the Claude panel, type these one at a time:
+3. In the Claude panel, type:
    ```
    /plugin install aotearoa-starter --marketplace Aotearoa-SGKH/claude-kit
    ```
