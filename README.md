@@ -8,6 +8,7 @@ for a person or small business, and **habit-nudge**, a reminder of good habits. 
 | client-setup | Interviews the person, writes their own `~/.claude/CLAUDE.md` with safety rules, offers safer settings | "set me up" |
 | build-a-skill | Builds a skill the right way (done-checklist → interview → examples → self-check), or fixes one | "make a skill for…", "fix the skill" |
 | plain-writing | Plain NZ English that doesn't read as AI-written; never invents facts or reviews | "write a post about…", "make this sound human" |
+| five-hats | Claude's 5 Hats: a straight second opinion on a real decision. Five hats (Investigator, Innovator, Critic, Developer, Implementer) answer separately, are marked blind, and a chair gives one recommendation and one first step. Suggests itself for big decisions but asks first | "put the 5 hats on this…" |
 
 - **habit-nudge**: after 30 prompts, or once a session has been summarised, a quiet line above the prompt suggests a new session and "fix the skill, not the chat". "Later" snoozes it.
 - Install: `/plugin install aotearoa-starter --marketplace Aotearoa-SGKH/claude-kit` and `/plugin install habit-nudge --marketplace Aotearoa-SGKH/claude-kit` (Claude Code 2.1.275+). Client setup: see [SETUP.md](SETUP.md).

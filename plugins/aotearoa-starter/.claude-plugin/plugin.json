@@ -1,7 +1,7 @@
 {
   "name": "aotearoa-starter",
-  "version": "0.1.0",
-  "description": "Sets Claude up for a new person (interview → their own CLAUDE.md), builds and fixes skills with a done-checklist, and writes in plain NZ English.",
+  "version": "0.2.0",
+  "description": "Sets Claude up for a new person (interview → their own CLAUDE.md), builds and fixes skills with a done-checklist, writes in plain NZ English, and gives a straight second opinion on big decisions (Claude's 5 Hats).",
   "author": {
     "name": "Market Aotearoa"
   },
