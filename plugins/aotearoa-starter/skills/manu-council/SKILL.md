@@ -1,6 +1,6 @@
 ---
 name: manu-council
-description: The Six Manu, Market Aotearoa's decision council. Gets a straight second opinion on a real decision from six New Zealand birds (manu). Five each look at it one way only, separately (Kiwi facts, Tūī feelings, Ruru risks, Kererū benefits, Kea new ideas), their answers are marked blind, and Toroa the albatross frames the question at the start and writes the verdict and one first step at the end. Run it when the person says "put the manu on this", "run the council on this", "six manu" or "call the manu in on this". When they face a decision with real stakes (a price, a hire, a new product or service, a big purchase, taking on a client, a plan they're about to commit to), suggest it in one line and wait for a yes. Not for facts, writing jobs or small everyday questions.
+description: Six NZ birds give a straight second opinion on a real decision. Use for "put the manu on this" or "run the council"; for a big decision, offer it first. Not for facts or writing.
 ---
 
 # The Six Manu: Decision Council
@@ -14,6 +14,12 @@ Feelings are the part other versions skip. Tūī asks how the decision feels to 
 touches. For small businesses and households, that is often what is really holding the decision up.
 
 Each bird is chosen for what it does in nature, not for Māori tradition about it.
+
+## When to run it
+Run it when the person says "put the manu on this", "run the council on this", "six manu" or
+"call the manu in on this". When they face a decision with real stakes (a price, a hire, a new
+product or service, a big purchase, taking on a client, a plan they're about to commit to),
+suggest it in one line and wait for a yes. Not for facts, writing jobs or small everyday questions.
 
 ## Must-follow (read first)
 - **Ask before running.** If the person didn't ask for the council, say in one line why it fits

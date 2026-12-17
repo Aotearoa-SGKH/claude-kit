@@ -1,6 +1,6 @@
 {
   "name": "aotearoa-starter",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Sets Claude up for a new person (interview → their own CLAUDE.md), builds and fixes skills with a done-checklist, writes in plain NZ English, and gives a straight second opinion on big decisions (the Six Manu decision council).",
   "author": {
     "name": "Market Aotearoa"
