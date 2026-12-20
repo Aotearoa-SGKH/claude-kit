@@ -21,7 +21,11 @@ yours on their machine, and never type their passwords for them.
 
 ## B. Client uses the Claude app only (claude.ai, desktop or phone)
 1. Settings → Capabilities → turn on **Code execution and file creation**.
-2. On your machine: `powershell -File scripts\zip-skills.ps1` → ZIPs in `dist\`.
+2. Download the ZIPs straight from GitHub (no install needed, works on a Mac too):
+   - https://github.com/Aotearoa-SGKH/claude-kit/raw/main/dist/plain-writing.zip
+   - https://github.com/Aotearoa-SGKH/claude-kit/raw/main/dist/manu-council.zip
+   - https://github.com/Aotearoa-SGKH/claude-kit/raw/main/dist/build-a-skill.zip
+   - https://github.com/Aotearoa-SGKH/claude-kit/raw/main/dist/client-setup.zip
 3. In their app: Customize → Skills → + → Upload a skill → pick each ZIP. Check each is on.
 4. Settings → Profile → paste a short "About me" (use
    `plugins/aotearoa-starter/skills/client-setup/templates/CLAUDE.md` as the outline).
@@ -36,6 +40,7 @@ yours on their machine, and never type their passwords for them.
       Claude asks before sending, posting, buying or deleting
 
 ## Updating clients later
-Push changes to this repo, bump `version` in `plugins/aotearoa-starter/.claude-plugin/plugin.json`.
+Rebuild the ZIPs (`powershell -File scripts\zip-skills.ps1`) and commit `dist\` with the change, so the download
+links above stay current. Push changes to this repo, bump `version` in `plugins/aotearoa-starter/.claude-plugin/plugin.json`.
 Clients get it with `/plugin marketplace update market-aotearoa` (or automatically if they
 turned on auto-update in /plugin).
