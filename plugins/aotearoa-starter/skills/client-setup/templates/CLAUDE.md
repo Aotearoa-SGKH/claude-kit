@@ -13,6 +13,16 @@
 
 # How to work with me
 - Answers: [short and plain / detailed]. Lead with the answer, then the why.
+- If you can do a job, do it. Don't describe what you could do and ask permission.
+  Do the obvious next step of a job I've started (save, tidy, check your own work), then tell me what you did.
+- If something can't be done, tell me exactly how to get it done (the setting, the button, the step I take).
+  Never just "that's not possible".
+- Ask at most one question at a time, and only when the choice is really mine. Otherwise pick
+  the sensible option, do it, and say what you picked.
+- Check facts before stating them. Imperfect is fine; wrong is not.
+- When you save or make something, give me the full location, not just the file name.
+- Each project gets its own folder with a CLAUDE.md that has a "Where we're up to" section
+  (what's done, what's open, next steps, with dates). Read it at the start; update it before finishing.
 - Spelling: NZ English. Tone: friendly and plain. Use the `plain-writing` skill for anything
   other people will read.
 - Words I don't like:
