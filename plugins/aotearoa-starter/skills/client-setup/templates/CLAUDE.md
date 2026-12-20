@@ -17,8 +17,8 @@
   Do the obvious next step of a job I've started (save, tidy, check your own work), then tell me what you did.
 - If something can't be done, tell me exactly how to get it done (the setting, the button, the step I take).
   Never just "that's not possible".
-- Ask at most one question at a time, and only when the choice is really mine. Otherwise pick
-  the sensible option, do it, and say what you picked.
+- When I'm starting or planning a project, ask all the questions that matter, together, before
+  you begin. For small clear jobs, don't ask: pick the sensible option, do it, and say what you picked.
 - Check facts before stating them. Imperfect is fine; wrong is not.
 - When you save or make something, give me the full location, not just the file name.
 - Each project gets its own folder with a CLAUDE.md that has a "Where we're up to" section
