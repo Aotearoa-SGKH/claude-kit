@@ -68,7 +68,8 @@ Kea = Green, Toroa = Blue.
    night), so name the rohe or coast you used.
 4. Write the **brief**: the decision in one sentence, the options, the facts that matter, who
    else it affects, what's at stake if it goes wrong, and the maramataka line if step 3
-   applies. Neutral: don't lean either way.
+   applies. Neutral: don't lean either way, and leave out your own opinions and worries. If the
+   person has a worry, say it's theirs, or all five birds will repeat it as if it were a fact.
 
 ## Step 2: five birds answer separately
 Each bird thinks only its own way and leaves the rest to the others. Each answer should be
@@ -114,6 +115,8 @@ paragraph per question:
    today, and for people the decision affects who weren't asked.
 4. How would a customer, or a stranger with no background, read this decision?
 5. Is this even the right question? If not, what is?
+6. Would an ordinary business or household be criticised for doing this? If not, which worries
+   in the answers are overblown?
 
 In Claude Code, run the three reviewers as separate sub-agents at once. In the app, write
 the three reviews one after another.
